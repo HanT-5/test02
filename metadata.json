@@ -1,0 +1,8 @@
+{
+  "name": "Copy of 2025 AI 혁신 서밋 랜딩페이지",
+  "description": "2025년 AI 혁신 서밋을 홍보하는 프리미엄 이벤트 랜딩페이지입니다. Gemini API를 활용한 스마트 안내 챗봇 기능이 포함되어 있습니다.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
